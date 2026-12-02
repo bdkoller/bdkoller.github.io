@@ -6,22 +6,43 @@
   <title>AGU26 · Research · Mines · Benjamin Koller</title>
   <meta name="description" content="Explore the Yampa River Basin seismic research project: AGU26 posters, project video, presentation slides, and full papers from the Mines Geophysics Field Camp team.">
   <link rel="stylesheet" href="../../../style.css">
+  <link rel="stylesheet" href="../../../design.css">
   <link rel="stylesheet" href="project.css">
 </head>
 <body class="project-page" id="top">
-  <header>
+  <header class="site-header">
     <div class="bar">
       <a href="../../../index.html" class="brand">Benjamin Koller</a>
-      <nav aria-label="Main navigation"><a href="../../index.html" aria-current="location">Mines</a> <a href="../../../personal/index.html">Personal</a></nav>
+      <nav aria-label="Main navigation"><a href="../../index.html" aria-current="location">Mines</a> <a href="../../../personal/index.html">Personal</a> <a href="index.html" aria-current="page">AGU26</a></nav>
     </div>
   </header>
   <main>
     <nav class="crumb" aria-label="Breadcrumb"><a href="../../../index.html">Home</a> / <a href="../../index.html">Mines</a> / <a href="../index.html">Research</a> / <span aria-current="page">AGU26</span></nav>
-    <div class="hero project-hero">
-      <p class="project-eyebrow">AGU26 · Steamboat Springs, Colorado</p>
-      <h1>Seismic characterization of the Yampa River Basin</h1>
-      <p class="project-lead">From field seismic data to a model of the basin beneath the Yampa valley. Explore the processing, geologic interpretation, and supporting materials behind our AGU posters.</p>
-      <p class="project-byline">Benjamin Koller, Zachary Shallenberger, Lillian Hanson, Alex Larner, and Aucklynn Sacco<br>With the 2026 Mines Geophysics Field Camp team<br>Colorado School of Mines</p>
+    <div class="project-hero">
+      <div class="project-hero-copy">
+        <h1>Seismic characterization of the Yampa River Basin</h1>
+        <p class="project-lead">From field seismic data to a model of the basin beneath the Yampa valley.</p>
+        <div class="project-hero-actions">
+          <a href="#posters" class="button">Explore the posters</a>
+          <a href="#papers" class="text-link">Read the papers</a>
+        </div>
+      </div>
+      <figure class="project-hero-figure">
+        <img src="../../../assets/research/yampa-basement-model.jpg" width="1279" height="824" alt="Three-dimensional basement surface model of the Yampa River Basin, with depth contours and a color scale." fetchpriority="high">
+        <figcaption>Basement surface reconstructed from reflection horizons. From the <a href="GRIDDY_PT1_AGU_POSTER.pdf" target="_blank" rel="noopener">processing and modeling poster</a>.</figcaption>
+      </figure>
+    </div>
+
+    <div class="project-credits">
+      <div class="meeting-details">
+        <p class="meeting-name">AGU26</p>
+        <p>Steamboat Springs, Colorado</p>
+      </div>
+      <div>
+        <h2>Authors</h2>
+        <p class="project-byline">Benjamin Koller, Zachary Shallenberger, Lillian Hanson, Alex Larner, and Aucklynn Sacco</p>
+        <p class="project-affiliation">With the 2026 Mines Geophysics Field Camp team<br>Colorado School of Mines</p>
+      </div>
     </div>
 
     <nav class="project-nav" aria-label="Project sections">
@@ -34,7 +55,6 @@
 
     <section class="project-section" id="overview" aria-labelledby="overview-title">
       <div class="section-intro">
-        <p class="project-eyebrow">The project</p>
         <h2 id="overview-title">Looking beneath the Yampa valley</h2>
         <p>Reflection seismic surveys along Routt County Roads 14 and 22, combined with an existing survey along Highway 131, provide a window into the subsurface south of Steamboat Springs. Our work connects seismic data processing with structural and stratigraphic interpretation.</p>
       </div>
@@ -56,25 +76,28 @@
         </article>
       </div>
       <p class="project-note">Interpretation is less certain near survey intersections with limited seismic coverage, and relevant borehole data are unavailable to independently constrain the model. The papers discuss these limitations in detail.</p>
+      <figure class="project-survey-figure">
+        <img src="../../../assets/research/yampa-survey-layout.jpg" width="2316" height="1186" alt="Geologic map of the Yampa River Basin with RCR14, RCR22, and Highway 131 survey lines, beside the corresponding seismic sections arranged in a three-dimensional Petrel view." loading="lazy">
+        <figcaption>The survey in context: the geologic map and three reflection seismic lines brought together in Petrel. Figure from the <a href="GRIDDY_PT2_AGU_POSTER.pdf" target="_blank" rel="noopener">geologic interpretation poster</a>.</figcaption>
+      </figure>
     </section>
 
     <section class="project-section" id="posters" aria-labelledby="posters-title">
       <div class="section-intro">
-        <p class="project-eyebrow">At AGU</p>
         <h2 id="posters-title">The posters</h2>
-        <p>Two complementary parts of the same project: how we built the seismic model, and what it tells us about the basin. Expand a poster to scroll and zoom within its viewer, or open the original PDF for a larger view.</p>
+        <p>Two complementary studies: how we built the seismic model, and what it tells us about the basin. Expand a poster to explore it here, or open the original PDF.</p>
       </div>
 
       <details class="project-document" aria-labelledby="poster-processing-title">
         <summary class="document-heading">
           <span class="document-summary">
-            <span class="document-type">Poster · Part 1</span>
+            <span class="document-type">Poster, part 1</span>
             <span class="document-title" id="poster-processing-title" role="heading" aria-level="3">Reflection processing and modeling</span>
             <span class="document-description">The processing workflow, migrated seismic sections, and 3D subsurface model.</span>
           </span>
           <span class="document-actions">
-            <a href="https://studio.m-anage.com/agu/agu26/meetingapp.cgi/Paper/2092248" target="_blank" rel="noopener" aria-label="View AGU abstract 2092248, presentation ED31C-2468, in a new tab">AGU abstract ↗</a>
-            <a href="GRIDDY_PT1_AGU_POSTER.pdf" target="_blank" rel="noopener" aria-label="Open processing and modeling poster PDF in a new tab">Open PDF ↗</a>
+            <a href="https://studio.m-anage.com/agu/agu26/meetingapp.cgi/Paper/2092248" target="_blank" rel="noopener" aria-label="View AGU abstract 2092248, presentation ED31C-2468, in a new tab">AGU abstract</a>
+            <a href="GRIDDY_PT1_AGU_POSTER.pdf" target="_blank" rel="noopener" aria-label="Open processing and modeling poster PDF in a new tab">Open PDF</a>
             <a href="GRIDDY_PT1_AGU_POSTER.pdf" download>Download</a>
           </span>
         </summary>
@@ -84,13 +107,13 @@
       <details class="project-document" aria-labelledby="poster-interpretation-title">
         <summary class="document-heading">
           <span class="document-summary">
-            <span class="document-type">Poster · Part 2</span>
+            <span class="document-type">Poster, part 2</span>
             <span class="document-title" id="poster-interpretation-title" role="heading" aria-level="3">New interpretations from reflection seismic sounding</span>
             <span class="document-description">The five-layer geologic model, interpreted faults, and implications for basin evolution.</span>
           </span>
           <span class="document-actions">
-            <a href="https://studio.m-anage.com/agu/agu26/meetingapp.cgi/Paper/2084083" target="_blank" rel="noopener" aria-label="View AGU abstract 2084083, presentation ED31C-2470, in a new tab">AGU abstract ↗</a>
-            <a href="GRIDDY_PT2_AGU_POSTER.pdf" target="_blank" rel="noopener" aria-label="Open geologic interpretation poster PDF in a new tab">Open PDF ↗</a>
+            <a href="https://studio.m-anage.com/agu/agu26/meetingapp.cgi/Paper/2084083" target="_blank" rel="noopener" aria-label="View AGU abstract 2084083, presentation ED31C-2470, in a new tab">AGU abstract</a>
+            <a href="GRIDDY_PT2_AGU_POSTER.pdf" target="_blank" rel="noopener" aria-label="Open geologic interpretation poster PDF in a new tab">Open PDF</a>
             <a href="GRIDDY_PT2_AGU_POSTER.pdf" download>Download</a>
           </span>
         </summary>
@@ -102,12 +125,12 @@
       <details class="project-document" aria-labelledby="video-title">
         <summary class="document-heading">
           <span class="document-summary">
-            <span class="document-type">Video · YouTube</span>
+            <span class="document-type">Video on YouTube</span>
             <span class="document-title" id="video-title" role="heading" aria-level="2">Project video</span>
             <span class="document-description">The video opens at 9:22. Use the player timeline to explore the rest of the recording.</span>
           </span>
           <span class="document-actions">
-            <a href="https://www.youtube.com/watch?v=9NjTG6iGjng&amp;t=562s" target="_blank" rel="noopener">Watch on YouTube ↗</a>
+            <a href="https://www.youtube.com/watch?v=9NjTG6iGjng&amp;t=562s" target="_blank" rel="noopener">Watch on YouTube</a>
           </span>
         </summary>
         <div class="video-viewer">
@@ -118,19 +141,18 @@
 
     <section class="project-section" id="presentation" aria-labelledby="presentation-title">
       <div class="section-intro">
-        <p class="project-eyebrow">The full walkthrough</p>
         <h2 id="presentation-title">Presentation slides</h2>
         <p>Follow the project from its motivation and field methods through processing, interpretation, conclusions, and future work.</p>
       </div>
       <details class="project-document" aria-labelledby="slides-title">
         <summary class="document-heading">
           <span class="document-summary">
-            <span class="document-type">Presentation · PDF</span>
+            <span class="document-type">Presentation PDF</span>
             <span class="document-title" id="slides-title" role="heading" aria-level="3">Seismic and Geologic Insights into the Yampa River Basin</span>
             <span class="document-description">Processing, modeling, and interpretation.</span>
           </span>
           <span class="document-actions">
-            <a href="%5BPRESENTATION%5D%20Seismic%20and%20Geologic%20Insights%20into%20the%20Yampa%20River%20Basin%20Processing%2C%20Modeling%2C%20and%20Interpretation%E2%80%8B.pdf" target="_blank" rel="noopener" aria-label="Open presentation PDF in a new tab">Open PDF ↗</a>
+            <a href="%5BPRESENTATION%5D%20Seismic%20and%20Geologic%20Insights%20into%20the%20Yampa%20River%20Basin%20Processing%2C%20Modeling%2C%20and%20Interpretation%E2%80%8B.pdf" target="_blank" rel="noopener" aria-label="Open presentation PDF in a new tab">Open PDF</a>
             <a href="%5BPRESENTATION%5D%20Seismic%20and%20Geologic%20Insights%20into%20the%20Yampa%20River%20Basin%20Processing%2C%20Modeling%2C%20and%20Interpretation%E2%80%8B.pdf" download>Download</a>
           </span>
         </summary>
@@ -140,7 +162,6 @@
 
     <section class="project-section" id="papers" aria-labelledby="papers-title">
       <div class="section-intro">
-        <p class="project-eyebrow">Go deeper</p>
         <h2 id="papers-title">Read the full papers</h2>
         <p>The detailed methods, figures, results, and references behind the posters. Expand either paper to read it here or download it for later.</p>
       </div>
@@ -148,12 +169,12 @@
       <details class="project-document" aria-labelledby="processing-paper-title">
         <summary class="document-heading">
           <span class="document-summary">
-            <span class="document-type">Paper · Processing and modeling</span>
+            <span class="document-type">Paper, processing and modeling</span>
             <span class="document-title" id="processing-paper-title" role="heading" aria-level="3">Gettin’ GRIDDY with It</span>
             <span class="document-description">Seismic Processing and Modeling of the Yampa River Basin in Steamboat Springs, Colorado</span>
           </span>
           <span class="document-actions">
-            <a href="%5BPAPER%5D%20Optimal_Processes_and_Modeling_of_the_Yampa_Basin_in_Steamboat_Springs__CO.pdf" target="_blank" rel="noopener" aria-label="Open processing and modeling paper PDF in a new tab">Open PDF ↗</a>
+            <a href="%5BPAPER%5D%20Optimal_Processes_and_Modeling_of_the_Yampa_Basin_in_Steamboat_Springs__CO.pdf" target="_blank" rel="noopener" aria-label="Open processing and modeling paper PDF in a new tab">Open PDF</a>
             <a href="%5BPAPER%5D%20Optimal_Processes_and_Modeling_of_the_Yampa_Basin_in_Steamboat_Springs__CO.pdf" download>Download</a>
           </span>
         </summary>
@@ -163,12 +184,12 @@
       <details class="project-document" aria-labelledby="geology-paper-title">
         <summary class="document-heading">
           <span class="document-summary">
-            <span class="document-type">Paper · Geologic interpretation</span>
+            <span class="document-type">Paper, geologic interpretation</span>
             <span class="document-title" id="geology-paper-title" role="heading" aria-level="3">Geologically Resolving Dipping Deposits of Yampa Basin</span>
             <span class="document-description">New Interpretations of Yampa River Basin Evolution from Reflection Seismic Sounding</span>
           </span>
           <span class="document-actions">
-            <a href="%5BPAPER%5D%20Geologic_Review_in_Depositional_Dipping_Yampa_Basin.pdf" target="_blank" rel="noopener" aria-label="Open geologic interpretation paper PDF in a new tab">Open PDF ↗</a>
+            <a href="%5BPAPER%5D%20Geologic_Review_in_Depositional_Dipping_Yampa_Basin.pdf" target="_blank" rel="noopener" aria-label="Open geologic interpretation paper PDF in a new tab">Open PDF</a>
             <a href="%5BPAPER%5D%20Geologic_Review_in_Depositional_Dipping_Yampa_Basin.pdf" download>Download</a>
           </span>
         </summary>
@@ -177,8 +198,9 @@
     </section>
 
     <footer class="project-footer">
-      <a href="../index.html">← Back to Research</a>
-      <a href="#top">Back to top ↑</a>
+      <a href="../index.html">Back to Research</a>
+      <p>Benjamin Koller and the Mines Geophysics Field Camp team</p>
+      <a href="#top">Back to top</a>
     </footer>
   </main>
 </body>

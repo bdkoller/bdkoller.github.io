@@ -4,25 +4,63 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>Benjamin Koller</title>
+  <meta name="description" content="Research, coursework, and independent projects by Benjamin Koller at Colorado School of Mines.">
   <link rel="stylesheet" href="style.css">
+  <link rel="stylesheet" href="design.css">
+  <link rel="stylesheet" href="home.css">
 </head>
-<body>
-  <header>
+<body class="home-page" id="top">
+  <header class="site-header">
     <div class="bar">
       <a href="index.html" class="brand">Benjamin Koller</a>
-      <nav aria-label="Main navigation"><a href="mines/index.html">Mines</a> <a href="personal/index.html">Personal</a></nav>
+      <nav aria-label="Main navigation"><a href="mines/index.html">Mines</a> <a href="personal/index.html">Personal</a> <a href="mines/research/agu26/index.html">AGU26</a></nav>
     </div>
   </header>
   <main>
     <nav class="crumb" aria-label="Breadcrumb"><span aria-current="page">Home</span></nav>
-    <div class="hero">
-      <h1>Benjamin Koller</h1>
-      <p>A collection of my work at Colorado School of Mines and the projects I pursue outside of class.</p>
-    </div>
-    <div class="grid">
-      <a href="mines/index.html" class="card"><h2>Mines</h2><p>Course projects, research, and tools from Colorado School of Mines.</p></a>
-      <a href="personal/index.html" class="card"><h2>Personal</h2><p>Independent projects and tools I build outside of class.</p></a>
-    </div>
+    <section class="home-hero" aria-labelledby="home-title">
+      <div class="home-intro">
+        <h1 id="home-title">Benjamin Koller</h1>
+        <p>A collection of my work at Colorado School of Mines and the projects I pursue outside of class.</p>
+        <div class="home-actions">
+          <a href="#work" class="button">Explore my work</a>
+          <a href="mines/research/agu26/index.html" class="text-link">View the AGU project</a>
+        </div>
+      </div>
+      <a href="mines/research/agu26/index.html" class="featured-work" aria-label="Explore the Yampa River Basin research project at AGU26">
+        <figure>
+          <img src="assets/research/yampa-basement-model.jpg" width="1279" height="824" alt="Three-dimensional model of the Yampa River Basin basement surface, with contours and a depth color scale." fetchpriority="high">
+        </figure>
+        <div class="featured-work-heading">
+          <div>
+            <h2>Yampa River Basin</h2>
+            <p>Reflection seismic research at AGU26</p>
+          </div>
+          <svg class="arrow-icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 19 19 5M5 5h14v14"/></svg>
+        </div>
+      </a>
+    </section>
+
+    <section class="home-work" id="work" aria-labelledby="work-title">
+      <div class="home-work-heading">
+        <h2 id="work-title">Explore the collection</h2>
+        <p>At Mines and beyond the classroom.</p>
+      </div>
+      <a href="mines/index.html" class="work-entry">
+        <h3>Mines</h3>
+        <p>Course projects, research, and tools from Colorado School of Mines.</p>
+        <svg class="arrow-icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 12h16m-6-6 6 6-6 6"/></svg>
+      </a>
+      <a href="personal/index.html" class="work-entry">
+        <h3>Personal</h3>
+        <p>Independent projects and tools I build outside of class.</p>
+        <svg class="arrow-icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 12h16m-6-6 6 6-6 6"/></svg>
+      </a>
+    </section>
   </main>
+  <footer class="site-footer">
+    <p>Benjamin Koller<br>Colorado School of Mines</p>
+    <nav aria-label="Footer navigation"><a href="mines/index.html">Mines</a><a href="personal/index.html">Personal</a><a href="#top">Back to top</a></nav>
+  </footer>
 </body>
 </html>
