@@ -25,19 +25,4 @@ h1 { font:normal clamp(2.7rem,7vw,5.4rem)/1.08 Georgia,serif; letter-spacing:-.0
 h2 { font:normal 1.85rem/1.25 Georgia,serif; }
 .card p,.empty p { margin-top:.6rem; color:#485e62; }
 :focus-visible { outline:3px solid #17764f; outline-offset:4px; }
-.simulation-page .simulation-layout {
-  display:grid;
-  grid-template-rows:auto minmax(0,1fr);
-  gap:.65rem;
-  width:100%;
-  height:100vh;
-  height:100dvh;
-  padding:clamp(.5rem,1vw,1rem);
-}
-.simulation-toolbar { display:flex; flex-wrap:wrap; justify-content:space-between; align-items:center; gap:.5rem 1.5rem; }
-.simulation-heading { min-width:0; }
-.simulation-heading .crumb { font-size:.8rem; }
-.simulation-heading h1 { margin-top:.15rem; font-size:clamp(1.35rem,2vw,1.8rem); }
-.simulation-actions { display:flex; flex-wrap:wrap; align-items:center; gap:.35rem .65rem; font-size:.85rem; }
-.simulation-frame { display:block; width:100%; height:100%; min-height:0; border:1px solid var(--line); border-radius:.5rem; background:white; }
 @media(max-width:26rem) { .bar { flex-wrap:wrap; gap:.5rem; } }
