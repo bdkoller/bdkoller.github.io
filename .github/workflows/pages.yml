@@ -1,0 +1,81 @@
+# Install this workflow in bdkoller.github.io/.github/workflows/pages.yml.
+name: Deploy website with browser tsunami lab
+
+on:
+  push:
+    branches: [main]
+  workflow_dispatch:
+    inputs:
+      simulator_ref:
+        description: Project branch, tag, or commit to build
+        required: true
+        default: pyodide
+        type: string
+
+permissions:
+  contents: read
+  pages: write
+  id-token: write
+
+concurrency:
+  group: github-pages
+  cancel-in-progress: true
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    env:
+      TSUNAMI_SOURCE_REF: ${{ inputs.simulator_ref || 'pyodide' }}
+    steps:
+      - name: Check out website
+        uses: actions/checkout@v4
+        with:
+          path: website
+
+      - name: Check out simulation source
+        uses: actions/checkout@v4
+        with:
+          repository: bdkoller/GPGN436-Final-Project
+          ref: ${{ env.TSUNAMI_SOURCE_REF }}
+          path: simulator
+
+      - name: Set up Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+          cache: pip
+          cache-dependency-path: simulator/tsunami_lab/web/requirements-build.txt
+
+      - name: Install browser build dependencies
+        run: python -m pip install -r simulator/tsunami_lab/web/requirements-build.txt
+
+      - name: Prepare the complete existing website
+        run: |
+          python - <<'PY'
+          from pathlib import Path
+          import shutil
+          shutil.copytree(Path('website'), Path('_site'),
+                          ignore=shutil.ignore_patterns('.git', '.github'))
+          PY
+
+      - name: Build browser application at the existing project path
+        run: python simulator/tools/build_browser.py --out _site/mines/projects/tsunami-simulation-lab
+
+      - name: Configure GitHub Pages
+        uses: actions/configure-pages@v5
+
+      - name: Upload complete website
+        uses: actions/upload-pages-artifact@v4
+        with:
+          path: _site
+
+  deploy:
+    needs: build
+    runs-on: ubuntu-latest
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
+    steps:
+      - name: Publish website
+        id: deployment
+        uses: actions/deploy-pages@v4
