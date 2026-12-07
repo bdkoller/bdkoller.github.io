@@ -9,7 +9,7 @@ on:
       simulator_ref:
         description: Project branch, tag, or commit to build
         required: true
-        default: pyodide
+        default: main
         type: string
 
 permissions:
@@ -25,7 +25,7 @@ jobs:
   build:
     runs-on: ubuntu-latest
     env:
-      TSUNAMI_SOURCE_REF: ${{ inputs.simulator_ref || 'pyodide' }}
+      TSUNAMI_SOURCE_REF: ${{ inputs.simulator_ref || 'main' }}
     steps:
       - name: Check out website
         uses: actions/checkout@v4
